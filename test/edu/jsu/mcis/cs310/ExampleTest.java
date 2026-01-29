@@ -49,4 +49,11 @@ public class ExampleTest {
         assertEquals(expectedReverse3, actual);
     }
     
+    public void testmyString(){
+        Main m = new Main();
+        String input = "Ashton Avant";
+        String expected = "tnavA nothsA";
+        assertEquals(expected, m.reverse(input));
+    }
+    
 }
